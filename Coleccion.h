@@ -6,7 +6,7 @@
 using namespace std;
 
 class Coleccion {
-	vector<Ejemplar> listaLectura;
+	vector<Ejemplar*> listaLectura;
 	string nombreColeccion;
 
 public:
@@ -16,7 +16,10 @@ public:
 	}
 	~Coleccion();
 
-	void agregar_Ejemplar();
-	void eliminar_Ejemplar();
+	string getNombreColeccion();
+	void setNombreColeccion(string n);
+
+	void agregar_Ejemplar(Ejemplar* ejemplar);
+	void eliminar_Ejemplar(int indice);
 	void mostrar_Coleccion();
 };

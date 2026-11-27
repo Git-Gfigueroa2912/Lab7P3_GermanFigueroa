@@ -1,15 +1,42 @@
 #pragma once
-#include "Ejemplar.h"
 #include <iostream>
+#include <string>
+#include <vector>
+#include "Ejemplar.h"
+#include "Coleccion.h"
 
 class Biblioteca :public Ejemplar {
-public:
-	Biblioteca(string n, string a, double ra, string re, genero g, string sub)
-		:Ejemplar(n, a, ra, re, g, sub) {
+protected:
+	vector<Ejemplar*> ejemplares;
+	vector<Coleccion*> colecciones;
 
-	}
+public:
+	Biblioteca();
 	~Biblioteca();
 
-	void agregar_coleccion();
+	void agregar_ejemplar();
 	void listar_ejemplar();
+	void eliminar_ejemplar();
+
+	void agregar_coleccion();
+	void listar_coleccion();
+	void eliminar_coleccion();
+	void agregar_a_coleccion();
 };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

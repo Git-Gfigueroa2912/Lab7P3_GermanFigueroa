@@ -9,8 +9,8 @@ protected:
 	string ilustrador;
 
 public:
-	Comic(string n, string a, double ra, double re, string sub, int nV, int vL, string i)
-		:Ejemplar(n, a, ra, re, sub) {
+	Comic(string n, string a, double ra, string re, genero g, string sub, int nV, int vL, string i)
+		:Ejemplar(n, a, ra, re, g, sub) {
 		
 		numeroVolumenes = nV;
 		volumenesLeidos = vL;
@@ -18,6 +18,15 @@ public:
 
 	}
 	~Comic();
+
+	int getNumeroVolumenes();
+	void setNumeroVolumenes(int nV);
+
+	int getVolumenesLeidos();
+	void setVolumenesLeidos(int vL);
+
+	string getIlustrador();
+	void setIlustrador(string i);
 
 	void mostrarInfo() override;
 	void mostrarProgreso() override;
