@@ -139,10 +139,17 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Biblioteca.cpp" />
+    <ClCompile Include="Coleccion.cpp" />
+    <ClCompile Include="Comic.cpp" />
     <ClCompile Include="Ejemplar.cpp" />
     <ClCompile Include="Lab7P3_GermanFigueroa.cpp" />
+    <ClCompile Include="AudioLibro.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AudioLibro.h" />
+    <ClInclude Include="Biblioteca.h" />
+    <ClInclude Include="Coleccion.h" />
     <ClInclude Include="Comic.h" />
     <ClInclude Include="Ejemplar.h" />
     <ClInclude Include="Libro.h" />

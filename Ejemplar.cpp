@@ -2,6 +2,22 @@
 #include <iostream>
 
 Ejemplar::Ejemplar() {
+	nombre = "";
+	autor = "";
+	rating = 0.0;
+	review = "";
+	tipoGenero = Novela;
+	subCategoria = "";
+
+}
+Ejemplar::Ejemplar(string n, string a, double ra, string re, genero g, string sub) {
+	this->nombre = nombre;
+	this->autor = autor;
+	this->rating = rating;
+	this->review = review;
+	this->subCategoria = subCategoria;
+}
+Ejemplar::~Ejemplar() {
 
 }
 string Ejemplar::getNombre() {
@@ -28,6 +44,12 @@ string Ejemplar::getReview() {
 void Ejemplar::setReview(string review) {
 	this->review = review;
 }
+genero Ejemplar::getGenero() {
+	return tipoGenero;
+}
+void Ejemplar::setGenero(genero g) {
+	this->tipoGenero = g;
+}
 string Ejemplar::getSubCategoria() {
 	return subCategoria;
 }
@@ -35,7 +57,11 @@ void Ejemplar::setSubCategoria(string subCategoria) {
 	this->subCategoria = subCategoria;
 }
 void Ejemplar::mostrarInfo() {
-
+	cout << " Nombre: " << nombre << endl;
+	cout << " Autor: " << autor << endl;
+	cout << " Rating: " << rating << endl;
+	cout << " Review: " << review << endl;
+	cout << " SubCategoria: " << subCategoria << endl;
 }
 void Ejemplar::mostrarProgreso() {
 

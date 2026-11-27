@@ -7,7 +7,7 @@ enum genero {
 	Ciencia_Ficcion,
 	Drama,
 	Historia,
-	Novela,
+	Novela
 };
 
 class Ejemplar {
@@ -16,19 +16,14 @@ protected:
 	string autor;
 	double rating;
 	string review;
+	genero tipoGenero;
 	string subCategoria;
 
 public:
 
-	Ejemplar(string n, string a, double ra, string re, string sub) {
-		nombre = n;
-		autor = a;
-		rating = ra;
-		review = re;
-		subCategoria = sub;
-	}
-
-	~Ejemplar();
+	Ejemplar();
+	Ejemplar(string n, string a, double ra, string re, genero g, string sub);
+	virtual ~Ejemplar();
 
 	string getNombre();
 	void setNombre(string nombre);
@@ -42,12 +37,17 @@ public:
 	string getReview();
 	void setReview(string review);
 
+	genero getGenero();
+	void setGenero(genero g);
+
 	string getSubCategoria();
 	void setSubCategoria(string subCategoria);
 
 	virtual void mostrarInfo();
 	virtual void mostrarProgreso();
 	virtual void actualizarProgreso();
+
+	
 };
 
 
