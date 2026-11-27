@@ -4,8 +4,8 @@
 
 class Biblioteca :public Ejemplar {
 public:
-	Biblioteca(string n, string a, double ra, string re, string sub)
-		:Ejemplar(n, a, ra, re, sub) {
+	Biblioteca(string n, string a, double ra, string re, genero g, string sub)
+		:Ejemplar(n, a, ra, re, g, sub) {
 
 	}
 	~Biblioteca();

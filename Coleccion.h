@@ -10,6 +10,7 @@ class Coleccion {
 	string nombreColeccion;
 
 public:
+	Coleccion();
 	Coleccion(string n) {
 		nombreColeccion = n;
 	}

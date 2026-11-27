@@ -1,6 +1,6 @@
 #include "Coleccion.h"
 
-Coleccion::~Coleccion() {
+Coleccion::Coleccion() {
 
 }
 void Coleccion::agregar_Ejemplar() {
