@@ -3,6 +3,9 @@
 #include <string>
 #include <vector>
 #include "Ejemplar.h"
+#include <string>
+#include <vector>
+
 using namespace std;
 
 class Coleccion {

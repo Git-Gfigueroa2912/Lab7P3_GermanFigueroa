@@ -5,7 +5,7 @@
 #include "Ejemplar.h"
 #include "Coleccion.h"
 
-class Biblioteca :public Ejemplar {
+class Biblioteca {
 protected:
 	vector<Ejemplar*> ejemplares;
 	vector<Coleccion*> colecciones;

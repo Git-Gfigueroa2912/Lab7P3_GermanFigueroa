@@ -145,6 +145,7 @@
     <ClCompile Include="Ejemplar.cpp" />
     <ClCompile Include="Lab7P3_GermanFigueroa.cpp" />
     <ClCompile Include="AudioLibro.cpp" />
+    <ClCompile Include="Libro.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AudioLibro.h" />
